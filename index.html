@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tatiana Studio — Travel & Dogs</title>
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- NAV -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">
+        <div class="brand-logo">TD</div>
+        <div>
+          <div class="brand-title">Tatiana Studio</div>
+          <div class="brand-sub">Travel • Photos • Vibes</div>
+        </div>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#features">Características</a>
+        <a href="#plans">Planes</a>
+        <a href="#about">Sobre mí</a>
+        <a href="#contact">Contacto</a>
+        <button class="cta">Comenzar</button>
+      </nav>
+
+      <button class="menu-btn" id="menuBtn">
+        <i class="bx bx-menu"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main class="container main">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-left">
+        <h1 class="hero-title">Descubre lugares. Comparte historias. Ama a los animales.</h1>
+        <p class="hero-sub">
+          Mini guías, tips para viajar con mascotas y contenido visual pensado para aventureros reales.
+        </p>
+
+        <div class="hero-cta">
+          <a class="btn primary" href="#">Ver mi TikTok</a>
+          <a class="btn ghost" href="#contact">Buscar contenido</a>
+        </div>
+
+        <!-- ⭐ NUEVA SECCIÓN DE ESTADÍSTICAS MEJORADA ⭐ -->
+        <div class="hero-stats">
+          <div class="stat">
+            <div class="stat-icon">🌿</div>
+            <div class="stat-info">
+              <span class="stat-number">+120</span>
+              <span class="stat-label">Lugares</span>
+            </div>
+          </div>
+
+          <div class="stat">
+            <div class="stat-icon">🐶</div>
+            <div class="stat-info">
+              <span class="stat-number">+300</span>
+              <span class="stat-label">Seguidores</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="hero-card">
+          <img class="hero-image"
+               src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=60"
+               alt="Paisaje" />
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section id="features" class="features">
+      <h2>Qué encontrarás</h2>
+      <p class="muted">Itinerarios rápidos, consejos para viajar con mascotas y contenido visual.</p>
+
+      <div class="cards">
+        <article class="card">
+          <h3>Guías rápidas</h3>
+          <p>Contenido pensado para leerse en 1 minuto.</p>
+        </article>
+
+        <article class="card">
+          <h3>Viajar con mascotas</h3>
+          <p>Checklist, hoteles pet-friendly y cuidados.</p>
+        </article>
+
+        <article class="card">
+          <h3>Contenido visual</h3>
+          <p>Fotos y clips listos para redes.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- PLANS -->
+    <section id="plans" class="plans">
+      <h2>Planes</h2>
+
+      <div class="plan-grid">
+        <div class="plan">
+          <h4>Free</h4>
+          <p class="price">0</p>
+          <button class="btn outline">Comenzar gratis</button>
+        </div>
+
+        <div class="plan featured">
+          <h4>Pro</h4>
+          <p class="price">4.99<span class="small">/mes</span></p>
+          <button class="btn primary">Suscribirme</button>
+        </div>
+
+        <div class="plan">
+          <h4>Equipo</h4>
+          <p class="price">9.99<span class="small">/mes</span></p>
+          <button class="btn outline">Contactar</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about">
+      <h2>Sobre mí</h2>
+
+      <div class="about-grid">
+        <div>
+          <p>Soy Tatiana, viajera y amante de los animales. Comparto contenido real y útil.</p>
+          <p class="muted">Experiencias auténticas, sin filtros innecesarios.</p>
+        </div>
+
+        <div class="about-photo">
+          <img
+            src="https://images.unsplash.com/photo-1508672019048-805c876b67e2?auto=format&fit=crop&w=800&q=60"
+            alt="Tatiana">
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact">
+      <h2>Contacto</h2>
+
+      <form class="contact-form">
+        <input type="text" placeholder="Tu nombre" required>
+        <input type="email" placeholder="Correo" required>
+        <textarea rows="4" placeholder="Mensaje..."></textarea>
+
+        <div class="form-actions">
+          <button class="btn primary" type="submit">Enviar</button>
+          <button class="btn ghost" type="reset">Limpiar</button>
+        </div>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    © 2025 Tatiana Studio — Travel & Dogs
+  </footer>
+
+</body>
+</html>
